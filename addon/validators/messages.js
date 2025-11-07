@@ -1,6 +1,6 @@
 import { getOwner } from '@ember/application';
 import { warn } from '@ember/debug';
-import { inject as service } from '@ember/service';
+import { service } from '@ember/service';
 import { isEmpty } from '@ember/utils';
 import ValidatorsMessages from 'ember-cp-validations/validators/messages';
 
